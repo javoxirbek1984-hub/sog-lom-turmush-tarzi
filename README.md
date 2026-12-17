@@ -1,0 +1,1 @@
+# sog-lom-turmush-tarzi
